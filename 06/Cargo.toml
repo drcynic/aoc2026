@@ -2,6 +2,7 @@
 name = "day06"
 version = "0.1.0"
 edition = "2024"
+default-run = "day06"
 
 [dependencies]
 bitstream-io = "4.1.0"
